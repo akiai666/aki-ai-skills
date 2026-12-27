@@ -25,3 +25,5 @@
 ## 许可证
 
 [MIT](LICENSE)
+
+[阿奇Aki · AI 资料大全](https://hcnuu1tvbvbb.feishu.cn/wiki/DLqtwVo2eimVKMkl3iQcIyN1nGf)
