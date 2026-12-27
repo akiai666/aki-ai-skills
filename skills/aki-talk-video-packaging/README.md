@@ -6,6 +6,15 @@
 
 ## 安装
 
+复制这段话，发给智能体。
+
+```text
+请把 https://github.com/akiai666/aki-ai-skills 里的 aki-talk-video-packaging 装到当前项目。只装这一个。装好后验证能否使用，缺什么依赖就告诉我。
+```
+
+<details>
+<summary>手动安装与环境要求</summary>
+
 在项目目录运行以下命令，或将本目录复制到项目的 `.agents/skills/` 下。
 
 ```sh
@@ -14,13 +23,20 @@ npx skills add akiai666/aki-ai-skills --skill aki-talk-video-packaging --agent c
 
 需要支持本地剪辑的智能体。脚本适用于 macOS、Linux 或 WSL。请安装 Python 3.9+、FFmpeg 8+ 和 ffprobe。FFmpeg 需包含 libx264 和 drawtext。
 
+</details>
+
 ## 使用
 
-给智能体一条带原声的口播和一条参考视频。分轨录音可以另附。发送这段话。
+把这句话发给智能体，附上你的口播视频，或贴上视频路径。
 
-> $aki-talk-video-packaging<br>
-> 保留原声。先给我三版设计图。<br>
-> 选好再做样片。确认后再做全片。
+```text
+$aki-talk-video-packaging 帮我包装一下这条口播视频。
+```
+
+<details>
+<summary>参考片与横竖屏设置</summary>
+
+开源版不含参考片。还没配置时，智能体会请你提供。
 
 单独给参考片时，沿用它的画幅。想按时长自动选，就在本 Skill 下的 `assets/` 目录放好两条参考片。
 
@@ -30,6 +46,8 @@ npx skills add akiai666/aki-ai-skills --skill aki-talk-video-packaging --agent c
 | 超过 3 分钟 | 横屏 16:9 | `landscape.mp4` |
 
 可以直接指定横屏或竖屏。确认后，全片沿用同一画幅。
+
+</details>
 
 ## 分工
 
