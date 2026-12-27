@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播视频包装"
+  short_description: "按口播时长自动选横竖屏和参照，先审三版设计图，再审原声样片"
+  default_prompt: "用 $aki-talk-video-packaging 按全片时长自动选画幅和参照，先给我三版设计图，等我选定后再做原声样片。"

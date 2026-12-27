@@ -8,6 +8,7 @@ This repository contains selected public skills from Aki's private skill workspa
 
 - [aki-ip-character-pack](skills/aki-ip-character-pack/README.md): 上传照片或视频，生成写实与 3D 卡通角色、独立多视图和离线 HTML 图库。
 - `aki-ip-viral-cover`: generate three high-impact Aki IP cover variants from a title.
+- [aki-talk-video-packaging](skills/aki-talk-video-packaging) · 给真人口播配图解和字幕。先选设计，再审原声样片。
 
 ## Usage
 

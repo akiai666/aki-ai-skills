@@ -1,0 +1,8 @@
+assets/
+*.mov
+*.mp4
+*.m4v
+*.srt
+*.wav
+审片.json
+临时对照/
